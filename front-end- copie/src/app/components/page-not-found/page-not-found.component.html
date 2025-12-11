@@ -1,0 +1,61 @@
+<!-- Logo EXiA géant en arrière-plan -->
+<div class="background-logo">EXiA</div>
+
+<!-- Icônes flottantes -->
+<div class="floating-icon">📊</div>
+<div class="floating-icon">📈</div>
+<div class="floating-icon">🔍</div>
+<div class="floating-icon">⚡</div>
+
+<div class="container">
+  <!-- Code 404 -->
+  <div class="error-code">404</div>
+
+  <!-- Titre -->
+  <h1 class="error-title">Page Introuvable</h1>
+
+  <!-- Sous-titre -->
+  <p class="error-subtitle">
+    Oups ! La page que vous recherchez semble avoir disparu dans le flux de
+    données.<br />
+    Elle a peut-être été déplacée, supprimée, ou n'a jamais existé.
+  </p>
+
+  <!-- Suggestions -->
+  <div class="suggestions">
+    <h3>Que pouvez-vous faire ?</h3>
+    <ul>
+      <li>Vérifiez l'URL dans la barre d'adresse</li>
+      <li>Retournez à la page d'accueil du Dashboard</li>
+      <li>Utilisez la recherche pour trouver ce que vous cherchez</li>
+      <li>Consultez la table des indicateurs</li>
+    </ul>
+  </div>
+
+  <!-- Boutons d'action -->
+  <div class="buttons">
+    <a routerLink="/dashboard" class="btn btn-primary">
+      <svg class="icon" viewBox="0 0 24 24">
+        <path
+          d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"
+        />
+      </svg>
+      Retour au Dashboard
+    </a>
+    <a routerLink="/indicateurs" class="btn btn-secondary">
+      <svg class="icon" viewBox="0 0 24 24">
+        <path d="M4 6h16M4 10h16M4 14h16M4 18h16" />
+      </svg>
+      Voir les Indicateurs
+    </a>
+  </div>
+
+  <!-- Détails techniques
+  <div class="error-details">
+    <span>Error Code:</span> 404 NOT_FOUND<br />
+    <span>Request Path:</span> <span id="currentPath"></span><br />
+    <span>Timestamp:</span> <span id="timestamp"></span><br />
+    <span>Application:</span> Dashboard Indicateurs v1.0<br />
+    <span>Status:</span> Page inexistante
+  </div> -->
+</div>
