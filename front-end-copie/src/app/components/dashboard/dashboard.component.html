@@ -1,0 +1,265 @@
+<app-header
+  [title]="'Dashboard'"
+  [loading]="loading"
+  [onRefresh]="fetchData.bind(this)"
+></app-header>
+
+<div class="p-6 space-y-6">
+  <!-- Filters -->
+  <div class="bg-gray-900 rounded-lg p-4 border border-gray-800">
+    <div class="flex items-center space-x-4">
+      <svg
+        class="w-5 h-5 text-gray-400"
+        fill="none"
+        stroke="currentColor"
+        viewBox="0 0 24 24"
+      >
+        <path
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+          d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"
+        ></path>
+      </svg>
+      <select
+        [(ngModel)]="selectedProject"
+        class="bg-gray-800 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-blue-500"
+      >
+        <option value="all">Tous les projets</option>
+        <option value="AWB">AWB</option>
+        <option value="BKS">BKS</option>
+      </select>
+      <select
+        [(ngModel)]="selectedActivite"
+        class="bg-gray-800 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-blue-500"
+      >
+        <option value="all">Toutes les activités</option>
+        <option value="cheque">Chèque</option>
+        <option value="lcn">LCN</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Stats Cards -->
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+    <app-stats-card
+      title="Fichiers traités"
+      [value]="stats?.nombreFichiers || 0"
+      [trend]="12"
+      color="blue"
+      [iconPath]="icons.database"
+    >
+    </app-stats-card>
+
+    <app-stats-card
+      title="Quantité reçue"
+      [value]="stats?.totalRecue || 0"
+      [trend]="8"
+      color="green"
+      [iconPath]="icons.trending"
+    >
+    </app-stats-card>
+
+    <app-stats-card
+      title="Quantité envoyée"
+      [value]="stats?.totalEnvoyee || 0"
+      [trend]="-3"
+      color="purple"
+      [iconPath]="icons.check"
+    >
+    </app-stats-card>
+
+    <app-stats-card
+      title="Flux actifs"
+      [value]="stats?.nombreFlux || 0"
+      color="orange"
+      [iconPath]="icons.activity"
+    >
+    </app-stats-card>
+  </div>
+
+  <!-- Charts Placeholder -->
+  <!-- Charts Row -->
+  <!-- Charts Row -->
+  <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+    <!-- LINE CHART - Évolution horaire -->
+    <div class="bg-gray-900 rounded-lg p-6 border border-gray-800">
+      <h2 class="text-xl font-bold mb-4 flex items-center text-white">
+        <svg
+          class="w-5 h-5 mr-2 text-blue-500"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"
+          ></path>
+        </svg>
+        Évolution horaire
+      </h2>
+      <div style="height: 300px; position: relative">
+        <!-- 🔥 AJOUT DU *ngIf -->
+        <canvas
+          *ngIf="showLineChart"
+          #lineChart
+          baseChart
+          [data]="lineChartData"
+          [options]="lineChartOptions"
+          [type]="lineChartType"
+        ></canvas>
+        <!-- Placeholder pendant le chargement -->
+        <div
+          *ngIf="!showLineChart"
+          class="flex items-center justify-center h-full"
+        >
+          <div class="text-gray-500">Chargement...</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BAR CHART - Statistiques par projet -->
+    <div class="bg-gray-900 rounded-lg p-6 border border-gray-800">
+      <h2 class="text-xl font-bold mb-4 flex items-center text-white">
+        <svg
+          class="w-5 h-5 mr-2 text-green-500"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"
+          ></path>
+        </svg>
+        Statistiques par projet
+      </h2>
+      <div style="height: 300px; position: relative">
+        <!-- 🔥 AJOUT DU *ngIf -->
+        <canvas
+          *ngIf="showBarChart"
+          #barChart
+          baseChart
+          [data]="barChartData"
+          [options]="barChartOptions"
+          [type]="barChartType"
+        ></canvas>
+        <!-- Placeholder pendant le chargement -->
+        <div
+          *ngIf="!showBarChart"
+          class="flex items-center justify-center h-full"
+        >
+          <div class="text-gray-500">Chargement...</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Recent Files Table -->
+  <div class="bg-gray-900 rounded-lg border border-gray-800 overflow-hidden">
+    <div class="p-6 border-b border-gray-800">
+      <h2 class="text-xl font-bold flex items-center text-white">
+        <svg
+          class="w-5 h-5 mr-2 text-purple-500"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M13 10V3L4 14h7v7l9-11h-7z"
+          ></path>
+        </svg>
+        Fichiers récents
+      </h2>
+    </div>
+    <div class="overflow-x-auto">
+      <table class="w-full">
+        <thead class="bg-gray-800">
+          <tr>
+            <th
+              class="px-6 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Projet
+            </th>
+            <th
+              class="px-6 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Activité
+            </th>
+            <th
+              class="px-6 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Flux
+            </th>
+            <th
+              class="px-6 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Fichier
+            </th>
+            <th
+              class="px-6 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Statut
+            </th>
+            <th
+              class="px-6 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              H.Réception
+            </th>
+            <th
+              class="px-6 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              H.Intégration
+            </th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-800">
+          <tr
+            *ngFor="let file of recentFiles"
+            class="hover:bg-gray-800/50 transition-colors"
+          >
+            <td class="px-6 py-4 whitespace-nowrap">
+              <span
+                class="px-3 py-1 text-xs font-medium rounded-full bg-blue-500/10 text-blue-500"
+              >
+                {{ file.project }}
+              </span>
+            </td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">
+              {{ file.activite }}
+            </td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-300">
+              {{ file.nomFlux }}
+            </td>
+            <td class="px-6 py-4 text-sm text-gray-300 max-w-xs truncate">
+              {{ file.nomFichier }}
+            </td>
+            <td class="px-6 py-4 whitespace-nowrap">
+              <span
+                [class]="
+                  'px-3 py-1 text-xs font-medium rounded-full ' +
+                  getStatusClass(file.statut)
+                "
+              >
+                {{ file.statut }}
+              </span>
+            </td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-400">
+              {{ file.heureReception }}
+            </td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-400">
+              {{ file.heureIntegration }}
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,401 @@
+<app-header
+  [title]="'Tous les Indicateurs'"
+  [loading]="loading"
+  [onRefresh]="fetchData.bind(this)"
+></app-header>
+
+<div class="p-6 space-y-6">
+  <!-- Advanced Filters -->
+  <div class="bg-gray-900 rounded-lg p-6 border border-gray-800">
+    <div class="flex items-center justify-between mb-4">
+      <h3 class="text-lg font-bold flex items-center text-white">
+        <svg
+          class="w-5 h-5 mr-2 text-blue-500"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M3 4a1 1 0 011-1h16a1 1 0 011 1v2.586a1 1 0 01-.293.707l-6.414 6.414a1 1 0 00-.293.707V17l-4 4v-6.586a1 1 0 00-.293-.707L3.293 7.293A1 1 0 013 6.586V4z"
+          ></path>
+        </svg>
+        Filtres avancés
+      </h3>
+      <div class="flex items-center space-x-3">
+        <button
+          (click)="resetFilters()"
+          class="flex items-center space-x-2 px-4 py-2 bg-gray-800 hover:bg-gray-700 rounded-lg transition-colors text-white"
+        >
+          <svg
+            class="w-4 h-4"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M6 18L18 6M6 6l12 12"
+            ></path>
+          </svg>
+          <span>Réinitialiser</span>
+        </button>
+        <button
+          (click)="exportToCSV()"
+          class="flex items-center space-x-2 px-4 py-2 bg-green-600 hover:bg-green-700 rounded-lg transition-colors text-white"
+        >
+          <svg
+            class="w-4 h-4"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"
+            ></path>
+          </svg>
+          <span>Exporter CSV</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+      <!-- Search -->
+      <div class="relative lg:col-span-2">
+        <svg
+          class="absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-400 w-4 h-4"
+          fill="none"
+          stroke="currentColor"
+          viewBox="0 0 24 24"
+        >
+          <path
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            stroke-width="2"
+            d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
+          ></path>
+        </svg>
+        <input
+          type="text"
+          placeholder="Rechercher fichier ou flux..."
+          [(ngModel)]="searchTerm"
+          (ngModelChange)="onSearchChange()"
+          class="w-full pl-10 pr-4 py-2 bg-gray-800 border border-gray-700 rounded-lg text-white placeholder-gray-500 focus:outline-none focus:border-blue-500"
+        />
+      </div>
+
+      <!-- Project Filter -->
+      <select
+        [(ngModel)]="filterProject"
+        (ngModelChange)="onFilterChange()"
+        class="bg-gray-800 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-blue-500"
+      >
+        <option value="all">Tous les projets</option>
+        <option value="AWB">AWB</option>
+        <option value="BKS">BKS</option>
+        <option value="BMCE">BMCE</option>
+      </select>
+
+      <!-- Activite Filter -->
+      <select
+        [(ngModel)]="filterActivite"
+        (ngModelChange)="onFilterChange()"
+        class="bg-gray-800 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-blue-500"
+      >
+        <option value="all">Toutes les activités</option>
+        <option value="cheque">Chèque</option>
+        <option value="CHEQUE">CHEQUE</option>
+        <option value="lcn">LCN</option>
+        <option value="LCN">LCN</option>
+      </select>
+
+      <!-- Statut Filter -->
+      <select
+        [(ngModel)]="filterStatut"
+        (ngModelChange)="onFilterChange()"
+        class="bg-gray-800 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-blue-500"
+      >
+        <option value="all">Tous les statuts</option>
+        <option value="TRAITE">TRAITE</option>
+        <option value="ENVOYE">ENVOYE</option>
+        <!-- <option value="ERREUR">ERREUR</option>
+        <option value="EN_ATTENTE">EN_ATTENTE</option> -->
+      </select>
+
+      <!-- Type Traitement Filter -->
+      <select
+        [(ngModel)]="filterTypeTraitement"
+        (ngModelChange)="onFilterChange()"
+        class="bg-gray-800 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-blue-500"
+      >
+        <option value="all">Tous les types</option>
+        <option value="ALLER">ALLER</option>
+        <option value="RETOUR">RETOUR</option>
+      </select>
+
+      <!-- Date Debut -->
+      <input
+        type="date"
+        [(ngModel)]="filterDateDebut"
+        (ngModelChange)="onFilterChange()"
+        placeholder="Date début"
+        class="bg-gray-800 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-blue-500"
+      />
+
+      <!-- Date Fin -->
+      <input
+        type="date"
+        [(ngModel)]="filterDateFin"
+        (ngModelChange)="onFilterChange()"
+        placeholder="Date fin"
+        class="bg-gray-800 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-blue-500"
+      />
+
+      <!-- Items Per Page -->
+      <select
+        [(ngModel)]="itemsPerPage"
+        (ngModelChange)="changeItemsPerPage()"
+        class="bg-gray-800 border border-gray-700 rounded-lg px-4 py-2 text-white focus:outline-none focus:border-blue-500"
+      >
+        <option [value]="10">10 par page</option>
+        <option [value]="20">20 par page</option>
+        <option [value]="50">50 par page</option>
+        <option [value]="100">100 par page</option>
+      </select>
+    </div>
+
+    <div class="mt-4 flex items-center justify-between">
+      <div class="text-sm text-gray-400">
+        <span class="font-medium text-white">{{
+          filteredIndicateurs.length
+        }}</span>
+        résultat(s) trouvé(s)
+      </div>
+      <div
+        *ngIf="filterDateDebut || filterDateFin"
+        class="text-sm text-blue-400"
+      >
+        📅 Période :
+        {{ filterDateDebut ? (filterDateDebut | date : "dd/MM/yyyy") : "..." }}
+        →
+        {{ filterDateFin ? (filterDateFin | date : "dd/MM/yyyy") : "..." }}
+      </div>
+    </div>
+  </div>
+
+  <!-- Data Table -->
+  <div class="bg-gray-900 rounded-lg border border-gray-800 overflow-hidden">
+    <div class="overflow-x-auto">
+      <table class="w-full">
+        <thead class="bg-gray-800">
+          <tr>
+            <!-- <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              ID
+            </th> -->
+            <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Projet
+            </th>
+            <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Activité
+            </th>
+            <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Type
+            </th>
+            <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Type Flux
+            </th>
+            <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Flux
+            </th>
+            <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Fichier
+            </th>
+            <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              H. Réception
+            </th>
+            <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              H. Intégration
+            </th>
+            <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              H. Fin
+            </th>
+            <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Qté Reçue
+            </th>
+            <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Qté Envoyée
+            </th>
+            <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Statut
+            </th>
+            <th
+              class="px-4 py-3 text-left text-xs font-medium text-gray-400 uppercase"
+            >
+              Date
+            </th>
+          </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-800">
+          <tr
+            *ngFor="let item of currentItems"
+            class="hover:bg-gray-800/50 transition-colors"
+          >
+            <!-- <td class="px-4 py-3 text-sm text-gray-400">#{{ item.id }}</td> -->
+            <td class="px-4 py-3 whitespace-nowrap">
+              <span
+                class="px-2 py-1 text-xs font-medium rounded bg-blue-500/10 text-blue-500"
+              >
+                {{ item.project }}
+              </span>
+            </td>
+            <td class="px-4 py-3 text-sm text-gray-300">{{ item.activite }}</td>
+            <td class="px-4 py-3 whitespace-nowrap">
+              <span
+                [class]="
+                  'px-2 py-1 text-xs font-medium rounded ' +
+                  getTypeTraitementClass(item.typeTraitement)
+                "
+              >
+                {{ item.typeTraitement }}
+              </span>
+            </td>
+            <td class="px-4 py-3 text-sm text-gray-300">{{ item.typeFlux }}</td>
+            <td class="px-4 py-3 text-sm text-gray-300">{{ item.nomFlux }}</td>
+            <td
+              class="px-4 py-3 text-sm text-gray-300 max-w-xs truncate"
+              [title]="item.nomFichier"
+            >
+              {{ item.nomFichier }}
+            </td>
+            <td class="px-4 py-3 text-sm text-gray-400">
+              {{ item.heureReception || "-" }}
+            </td>
+            <td class="px-4 py-3 text-sm text-gray-400">
+              {{ item.heureIntegration || "-" }}
+            </td>
+            <td class="px-4 py-3 text-sm text-gray-400">
+              {{ item.heureFinTraitement || "-" }}
+            </td>
+            <td class="px-4 py-3 text-sm text-gray-300 text-center">
+              {{ item.qteRecue || "-" }}
+            </td>
+            <td class="px-4 py-3 text-sm text-gray-300 text-center">
+              {{ item.qteEnvoyee || "-" }}
+            </td>
+            <td class="px-4 py-3 whitespace-nowrap">
+              <span
+                [class]="
+                  'px-2 py-1 text-xs font-medium rounded ' +
+                  getStatusClass(item.statut)
+                "
+              >
+                {{ item.statut }}
+              </span>
+            </td>
+            <td class="px-4 py-3 text-sm text-gray-400 whitespace-nowrap">
+              {{ item.dateTraitement | date : "dd/MM/yyyy" }}
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <!-- Pagination -->
+    <div
+      class="bg-gray-800 px-6 py-4 flex items-center justify-between border-t border-gray-700"
+    >
+      <div class="text-sm text-gray-400">
+        Affichage de {{ startIndex }} à {{ endIndex }} sur
+        {{ filteredIndicateurs.length }} résultats
+      </div>
+      <div class="flex items-center space-x-2">
+        <button
+          (click)="changePage(currentPage - 1)"
+          [disabled]="currentPage === 1"
+          class="p-2 rounded-lg bg-gray-700 hover:bg-gray-600 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+        >
+          <svg
+            class="w-5 h-5 text-white"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M15 19l-7-7 7-7"
+            ></path>
+          </svg>
+        </button>
+
+        <div class="flex items-center space-x-1">
+          <button
+            *ngFor="let page of pageNumbers"
+            (click)="changePage(page)"
+            [class.bg-blue-600]="currentPage === page"
+            [class.text-white]="currentPage === page"
+            [class.bg-gray-700]="currentPage !== page"
+            [class.text-gray-300]="currentPage !== page"
+            class="px-3 py-1 rounded-lg transition-colors hover:bg-gray-600"
+          >
+            {{ page }}
+          </button>
+        </div>
+
+        <button
+          (click)="changePage(currentPage + 1)"
+          [disabled]="currentPage === totalPages"
+          class="p-2 rounded-lg bg-gray-700 hover:bg-gray-600 disabled:opacity-50 disabled:cursor-not-allowed transition-colors"
+        >
+          <svg
+            class="w-5 h-5 text-white"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M9 5l7 7-7 7"
+            ></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
