@@ -1,0 +1,588 @@
+2026-01-08 02:58:45.077 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=3h14m55s281ms755µs100ns).
+2026-01-08 12:58:41.139 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=9h59m59s447ms991µs).
+2026-01-08 12:59:01.895 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 12:59:01.895 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 12:59:01.895 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 12:59:01.895 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 12:59:01.909 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 12:59:01.909 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:01:50.969 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:01:50.979 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:01:50.990 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:01:50.995 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:01:51.000 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:01:51.024 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:02:51.028 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:02:51.028 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:02:53.997 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:02:53.997 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:02:56.014 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:02:56.014 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:03:33.361 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:03:33.366 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:03:33.376 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:03:33.383 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:03:33.401 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:03:33.455 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:04:33.463 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:04:33.464 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:04:36.385 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:04:36.386 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:04:38.384 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:04:38.385 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:05:15.847 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:05:15.860 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:05:15.860 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:05:15.868 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:05:15.878 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:05:15.878 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:06:15.906 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:06:15.909 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:06:18.870 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:06:18.870 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:06:20.886 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:06:20.886 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:06:58.294 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:06:58.304 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:06:58.323 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:06:58.326 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:06:58.330 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:06:58.371 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:07:58.383 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:07:58.383 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:08:01.324 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:08:01.324 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:08:03.327 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:08:03.328 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:08:40.757 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:08:40.766 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:08:40.778 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:08:40.785 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:08:40.788 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:08:40.809 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:09:40.823 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:09:40.824 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:09:43.792 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:09:43.792 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:09:45.794 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:09:45.794 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:10:23.166 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:10:23.166 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:10:23.176 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:10:23.187 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:10:23.195 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:10:23.233 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:11:23.239 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:11:23.241 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:11:26.191 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:11:26.191 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:11:28.190 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:11:28.190 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:12:05.693 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:12:05.698 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:12:05.713 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:12:05.719 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:12:05.723 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:12:05.774 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:13:05.788 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:13:05.789 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:13:08.720 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:13:08.722 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:13:10.738 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:13:10.738 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:13:48.171 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:13:48.182 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:13:48.195 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:13:48.225 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:13:48.235 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:13:48.273 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:14:48.284 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:14:48.284 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:14:51.201 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:14:51.202 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:14:53.234 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:14:53.235 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:15:30.626 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:15:30.626 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:15:30.644 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:15:30.652 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:15:30.658 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:15:30.697 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:16:30.698 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:16:30.698 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:16:33.647 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:16:33.647 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:16:35.666 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:16:35.666 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:17:12.949 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:17:12.953 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:17:12.966 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:17:12.970 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:17:12.982 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:17:13.019 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:18:13.033 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:18:13.034 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:18:15.976 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:18:15.976 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:18:17.985 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:18:17.990 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:18:55.382 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:18:55.393 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:18:55.446 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:18:55.451 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:18:55.471 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:18:55.531 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:19:55.535 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:19:55.535 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:19:58.456 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:19:58.456 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:20:00.460 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:20:00.460 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:20:37.805 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:20:37.815 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:20:37.815 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:20:37.825 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:20:37.825 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:20:37.851 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:21:37.852 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:21:37.852 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:21:40.832 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:21:40.832 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:21:42.840 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:21:42.840 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:22:20.254 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:22:20.260 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:22:20.280 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:22:20.291 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:22:20.301 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:22:20.332 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:23:20.337 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:23:20.337 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:23:23.287 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:23:23.288 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:23:25.304 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:23:25.305 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:24:02.784 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:24:02.793 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:24:02.800 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:24:02.812 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:24:02.812 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:24:02.834 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:25:02.842 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:25:02.842 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:25:05.807 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:25:05.808 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:25:07.826 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:25:07.826 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:25:45.222 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:25:45.234 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:25:45.234 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:25:45.249 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:25:45.254 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:25:45.266 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:26:45.281 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:26:45.282 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:26:48.247 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:26:48.248 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:26:50.263 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:26:50.263 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:27:27.610 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:27:27.620 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:27:27.630 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:27:27.641 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:27:27.641 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:27:27.662 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:28:27.667 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:28:27.667 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:28:30.646 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:28:30.646 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:28:32.657 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:28:32.658 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:29:10.052 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:29:10.064 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:29:10.070 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:29:10.084 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:29:10.090 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:29:10.106 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:30:10.125 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:30:10.125 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:30:13.073 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:30:13.074 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:30:15.098 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:30:15.098 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:30:52.563 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:30:52.608 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:30:52.643 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:30:52.678 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:30:52.688 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:30:52.768 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:31:52.783 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:31:52.783 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:31:55.653 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:31:55.654 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:31:57.699 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:31:57.699 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:32:35.122 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:32:35.141 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:32:35.141 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:32:35.153 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:32:35.162 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:32:35.182 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:33:35.198 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:33:35.198 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:33:38.155 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:33:38.156 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:33:40.164 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:33:40.164 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:34:17.543 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:34:17.554 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:34:17.565 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:34:17.575 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:34:17.575 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:34:17.596 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:35:17.605 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:35:17.605 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:35:20.569 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:35:20.586 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:35:22.588 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:35:22.588 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:35:59.877 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:35:59.880 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:35:59.890 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:35:59.890 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:35:59.901 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:35:59.921 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:36:59.932 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:36:59.933 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:37:02.902 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:37:02.902 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:37:04.903 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:37:04.904 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:37:42.364 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:37:42.375 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:37:42.375 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:37:42.385 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:37:42.396 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:37:42.427 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:38:42.433 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:38:42.433 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:38:45.396 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:38:45.397 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:38:47.400 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:38:47.400 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:39:24.730 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:39:24.749 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:39:24.754 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:39:24.773 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:39:24.780 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:39:24.813 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:40:24.832 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:40:24.833 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:40:27.760 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:40:27.761 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:40:29.776 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:40:29.777 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:41:07.122 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:41:07.128 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:41:07.143 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:41:07.145 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:41:07.152 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:41:07.167 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:42:07.180 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:42:07.180 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:42:10.147 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:42:10.147 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:42:12.157 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:42:12.157 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:42:49.533 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:42:49.542 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:42:49.549 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:42:49.558 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:42:49.559 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:42:49.579 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:43:49.580 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:43:49.581 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:43:52.561 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:43:52.561 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:43:54.570 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:43:54.571 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:44:31.923 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:44:31.908 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:44:31.938 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:44:31.938 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:44:31.950 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:44:31.957 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:45:31.969 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:45:31.969 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:45:34.984 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:45:34.984 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:45:36.950 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:45:36.952 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:46:14.331 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:46:14.351 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:46:14.356 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:46:14.369 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:46:14.375 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:46:14.416 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:47:14.419 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:47:14.419 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:47:17.370 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:47:17.370 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:47:19.371 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:47:19.371 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:47:56.805 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:47:56.815 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:47:56.821 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:47:56.824 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:47:56.831 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:47:56.845 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:48:56.855 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:48:56.858 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:48:59.837 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:48:59.838 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:49:01.834 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:49:01.834 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:49:39.216 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:49:39.232 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:49:39.235 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:49:39.247 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:49:39.247 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:49:39.278 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:50:39.289 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:50:39.307 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:50:42.245 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:50:42.245 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:50:44.265 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:50:44.265 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:51:21.680 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:51:21.693 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:51:21.700 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:51:21.705 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:51:21.708 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:51:21.731 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:52:21.746 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:52:21.747 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:52:24.702 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:52:24.705 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:52:26.715 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:52:26.716 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:53:04.074 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:53:04.081 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:53:04.092 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:53:04.092 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:53:04.102 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:53:04.123 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:54:04.138 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:54:04.138 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:54:07.096 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:54:07.096 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:54:09.112 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:54:09.112 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:54:46.437 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:54:46.442 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:54:46.442 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:54:46.455 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:54:46.455 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:54:46.481 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:55:46.483 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:55:46.483 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:55:49.466 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:55:49.466 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:55:51.469 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:55:51.469 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:56:28.865 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:56:28.888 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:56:28.888 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:56:28.912 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:56:28.918 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:56:28.941 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:57:28.948 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:57:28.948 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:57:31.890 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:57:31.890 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:57:33.919 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:57:33.919 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:58:11.309 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:58:11.319 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:58:11.324 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:58:11.334 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:58:11.339 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:58:11.360 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 13:59:11.372 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 13:59:11.372 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 13:59:14.338 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 13:59:14.338 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 13:59:16.340 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 13:59:16.340 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 13:59:53.824 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 13:59:53.836 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 13:59:53.854 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 13:59:53.865 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 13:59:53.867 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 13:59:53.916 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 14:00:53.921 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 14:00:53.921 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 14:00:56.869 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 14:00:56.871 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 14:00:58.870 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 14:00:58.871 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 14:01:36.271 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 14:01:36.276 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 14:01:36.287 [scheduler-3] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 14:01:36.294 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 14:01:36.294 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 14:01:36.318 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 14:02:36.332 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 14:02:36.332 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 14:02:39.292 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 14:02:39.292 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 14:02:41.311 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 14:02:41.311 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 14:03:18.817 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 14:03:18.841 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 14:03:18.849 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 14:03:18.871 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 14:03:18.871 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 14:03:18.924 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 14:04:18.934 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 14:04:18.934 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 14:04:21.859 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 14:04:21.859 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 14:04:23.891 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 14:04:23.891 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 14:05:01.439 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 14:05:01.483 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 14:05:01.495 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 14:05:01.518 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 14:05:01.538 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 14:05:01.569 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 14:06:01.590 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 14:06:01.591 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 14:06:04.501 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 14:06:04.501 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 14:06:06.553 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 14:06:06.553 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 14:06:44.001 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 14:06:44.033 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 14:06:44.033 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 14:06:44.076 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 14:06:44.076 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 14:06:44.152 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 14:07:44.165 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 14:07:44.172 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 14:07:47.048 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 14:07:47.048 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 14:07:49.086 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 14:07:49.086 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 14:08:26.607 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 14:08:26.649 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 14:08:26.670 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 14:08:26.692 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 14:08:26.703 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 14:08:26.805 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 14:09:26.812 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 14:09:26.812 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 14:09:29.673 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 14:09:29.674 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 14:09:31.718 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 14:09:31.718 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 14:10:09.254 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 14:10:09.265 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 14:10:09.287 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 14:10:09.297 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 14:10:09.304 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 14:10:09.348 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 14:11:09.364 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 14:11:09.366 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 14:11:12.290 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 14:11:12.290 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 14:11:14.318 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 14:11:14.318 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 14:11:51.828 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 14:11:51.859 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 14:11:51.921 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 14:11:51.928 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 14:11:51.935 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 14:11:52.066 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 14:12:52.084 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 14:12:52.084 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 14:12:54.923 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 14:12:54.924 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 14:12:56.941 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 14:12:56.941 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 14:13:34.525 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 14:13:34.557 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 14:13:34.566 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 14:13:34.606 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 14:13:34.610 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 14:13:34.670 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 15:01:43.528 [HikariPool-1:housekeeper] WARN  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Thread starvation or clock leap detected (housekeeper delta=48m1s63ms259µs700ns).
+2026-01-08 15:02:05.724 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 15:02:05.727 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 15:02:05.724 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 15:02:05.728 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 15:02:05.724 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 15:02:05.728 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 15:03:30.413 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 15:03:30.441 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 15:03:30.458 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 15:03:30.492 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 15:03:30.503 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 15:03:30.549 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 15:04:30.565 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 15:04:30.566 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 15:04:33.470 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 15:04:33.471 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 15:04:35.519 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 15:04:35.521 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 15:05:12.843 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 15:05:12.856 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 15:05:12.863 [scheduler-1] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 15:05:12.874 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 15:05:12.874 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 15:05:12.895 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 15:06:12.914 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 15:06:12.914 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 15:06:15.866 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 15:06:15.867 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 15:06:17.894 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 15:06:17.895 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 15:06:19.557 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 15:06:20.536 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 15:06:43.059 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 15:06:43.704 [scheduler-5] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 15:06:50.538 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 15:06:52.672 [scheduler-2] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 15:07:25.540 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 15:07:25.540 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 15:07:26.923 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 15:07:27.635 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 15:07:46.718 [scheduler-4] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 15:07:46.719 [scheduler-4] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 15:07:52.678 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 15:07:52.680 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 15:08:23.468 [scheduler-4] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 15:08:25.038 [scheduler-4] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 15:08:30.661 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 15:08:31.612 [scheduler-3] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 15:08:32.648 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 15:08:32.649 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 15:08:33.857 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 15:08:34.629 [scheduler-5] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 15:09:28.050 [scheduler-2] INFO  c.e.i.s.FileSystemScannerBMCEService - 🚀 Début du traitement des fichiers BMCE
+2026-01-08 15:09:28.050 [scheduler-2] INFO  c.e.i.s.FileSystemScannerBMCEService - 📥 Traitement flux entrants BMCE
+2026-01-08 15:09:31.617 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers AWB
+2026-01-08 15:09:31.617 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants AWB
+2026-01-08 15:09:39.636 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 🚀 Début du traitement des fichiers BKS
+2026-01-08 15:09:39.636 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📥 Traitement flux entrants BKS
+2026-01-08 15:09:40.833 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants BKS
+2026-01-08 15:09:41.545 [scheduler-4] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement BKS terminé avec succès
+2026-01-08 15:09:44.723 [SpringApplicationShutdownHook] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Commencing graceful shutdown. Waiting for active requests to complete
+2026-01-08 15:09:44.835 [tomcat-shutdown] INFO  o.s.b.w.e.tomcat.GracefulShutdown - Graceful shutdown complete
+2026-01-08 15:09:52.608 [scheduler-2] INFO  c.e.i.s.FileSystemScannerBMCEService - 📤 Traitement flux sortants BMCE
+2026-01-08 15:09:53.022 [scheduler-2] INFO  c.e.i.s.FileSystemScannerBMCEService - ✅ Traitement BMCE terminé avec succès
+2026-01-08 15:09:54.632 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - 📤 Traitement flux sortants AWB
+2026-01-08 15:09:55.318 [scheduler-1] INFO  c.e.i.s.FileSystemScannerService - ✅ Traitement AWB terminé avec succès
+2026-01-08 15:09:55.372 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-01-08 15:09:55.462 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-01-08 15:09:55.497 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.
