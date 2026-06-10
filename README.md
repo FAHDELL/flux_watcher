@@ -1,84 +1,92 @@
-# Flux Watcher
+# Flux Watch
 
-## 📋 Présentation
-
-Flux Watcher est une application de supervision et de suivi des flux de fichiers développée avec Spring Boot.
-
-L'application permet de surveiller des répertoires locaux ou réseaux, d'analyser les flux entrants, de produire des indicateurs de suivi et d'exposer des informations de monitoring pour les équipes d'exploitation.
-
-Elle est conçue pour fonctionner dans des environnements de production avec :
-
-- Authentification sécurisée via Keycloak
-- Base de données MySQL
-- Journalisation centralisée
-- Monitoring Actuator
-- Configuration externalisée
+Plateforme de supervision et d'analyse de flux de fichiers permettant le suivi en temps réel des répertoires métiers, la collecte des métadonnées, la visualisation des indicateurs et la sécurisation des accès via Keycloak.
 
 ---
 
-## 🚀 Fonctionnalités
+## Architecture Globale
 
-### Surveillance des flux
+```mermaid
+flowchart LR
 
-- Scan automatique de répertoires
-- Détection de fichiers entrants
-- Analyse des flux de production
-- Génération d'indicateurs de suivi
+U[Utilisateur]
 
-### Sécurité
+FE[Angular 20 Frontend]
 
-- Authentification OAuth2 / JWT
-- Intégration Keycloak
-- Protection des API REST
-- Gestion CORS configurable
+KC[Keycloak IAM]
 
-### Monitoring
+API[Spring Boot API]
 
-- Endpoints Actuator
-- Health Checks
-- Métriques JVM
-- Métriques système
-- Support Prometheus
+DB[(MySQL FluxWatch)]
 
-### Base de données
+IAMDB[(MySQL IAM)]
 
-- Persistance via JPA / Hibernate
-- Compatible MySQL
-- Pool de connexions HikariCP
+SMB[Partages SMB]
 
-### Exploitation
+U --> FE
 
-- Logs applicatifs
-- Rotation automatique des logs
-- Configuration par variables d'environnement
-- Arrêt gracieux de l'application
+FE -->|OAuth2 Login| KC
 
----
+KC --> IAMDB
 
-## 🏗️ Architecture
+FE -->|JWT| API
 
-```text
-flux_watcher
-│
-├── back-end
-│   └── indicateur
-│       ├── src/main/java
-│       │   ├── controllers
-│       │   ├── services
-│       │   ├── repositories
-│       │   ├── entities
-│       │   ├── security
-│       │   └── exceptions
-│       │
-│       └── src/main/resources
-│           └── application.properties
-│
-└── documentation
+API --> DB
+
+API --> SMB
+
+API -->|Validation JWT| KC
 ```
 
 ---
 
-## 🛠️ Technologies utilisées
+## Présentation
+
+Flux Watch est une solution permettant :
+
+- La surveillance de répertoires réseau
+- Le suivi des flux entrants
+- L'analyse des métadonnées
+- La visualisation des indicateurs métier
+- La génération de tableaux de bord
+- La sécurisation des accès utilisateurs
+
+---
+
+# Architecture Technique
+
+## Frontend
+
+Technologies utilisées :
+
+| Technologie | Version |
+|------------|----------|
+| Angular | 20 |
+| TypeScript | Latest |
+| RxJS | Latest |
+| Tailwind CSS | Latest |
+| Chart.js | Latest |
+
+Port :
+
+```text
+4200
+```
+
+Fonctionnalités :
+
+- Authentification Keycloak
+- Gestion JWT
+- Dashboards
+- Visualisation graphique
+- Consommation des APIs REST
+- Gestion des rôles
+
+---
+
+## Backend
+
+Technologies utilisées :
 
 | Technologie | Version |
 |------------|----------|
@@ -86,237 +94,324 @@ flux_watcher
 | Spring Boot | 3.x |
 | Spring Data JPA | ✓ |
 | Spring Security | ✓ |
-| OAuth2 Resource Server | ✓ |
-| MySQL | ✓ |
-| HikariCP | ✓ |
+| Hibernate | ✓ |
 | Maven | ✓ |
-| Keycloak | ✓ |
-| Actuator | ✓ |
+
+Port :
+
+```text
+8787
+```
+
+Architecture logique :
+
+```text
+Presentation Layer
+       │
+       ▼
+Business Logic Layer
+       │
+       ▼
+Repository Layer
+       │
+       ▼
+MySQL
+```
+
+Responsabilités :
+
+### Presentation Layer
+
+- Contrôleurs REST
+- Validation des requêtes
+- Gestion des réponses HTTP
+
+### Business Logic Layer
+
+- Traitements métier
+- Calcul des indicateurs
+- Gestion des scans
+- Analyse des métadonnées
+
+### Repository Layer
+
+- Accès aux données
+- Requêtes JPA
+- Persistance MySQL
 
 ---
 
-## 📦 Installation
+# Authentification et Sécurité
 
-### Prérequis
+Flux Watch utilise Keycloak comme fournisseur d'identité.
+
+## Fonctionnement
+
+1. L'utilisateur accède à l'application Angular
+2. Redirection vers Keycloak
+3. Authentification OAuth2/OIDC
+4. Génération d'un JWT
+5. Transmission du JWT au Backend
+6. Validation du token
+7. Autorisation des accès
+
+---
+
+## Serveur IAM
+
+Technologie :
+
+```text
+Keycloak 26.4
+```
+
+Protocoles :
+
+- OAuth 2.0
+- OpenID Connect
+- JWT
+- SSO
+
+Port :
+
+```text
+8080
+```
+
+---
+
+# Surveillance des Flux
+
+Le moteur de surveillance analyse périodiquement les répertoires SMB.
+
+Répertoires surveillés :
+
+```text
+10.1.1.92/V5work
+10.1.1.92/V5work
+10.132.25/echanges
+```
+
+Mode de fonctionnement :
+
+```text
+Scan automatique toutes les 60 secondes
+```
+
+Actions réalisées :
+
+- Détection de nouveaux fichiers
+- Lecture des métadonnées
+- Analyse des flux
+- Mise à jour des indicateurs
+- Historisation
+
+---
+
+# Base de Données
+
+## Base Flux Watch
+
+Stocke :
+
+- Indicateurs
+- Métadonnées
+- Historique des flux
+- Résultats des scans
+
+Port :
+
+```text
+3306
+```
+
+---
+
+## Base IAM
+
+Utilisée par Keycloak.
+
+Stocke :
+
+- Utilisateurs
+- Rôles
+- Groupes
+- Sessions
+
+Port :
+
+```text
+3306
+```
+
+---
+
+# Flux de Données
+
+```mermaid
+sequenceDiagram
+
+participant User
+participant Angular
+participant Keycloak
+participant API
+participant SMB
+participant MySQL
+
+User->>Angular: Accès application
+
+Angular->>Keycloak: Login
+
+Keycloak-->>Angular: JWT
+
+Angular->>API: Requête REST + JWT
+
+API->>Keycloak: Validation JWT
+
+API->>SMB: Scan dossiers
+
+SMB-->>API: Métadonnées
+
+API->>MySQL: Sauvegarde
+
+API-->>Angular: Données Dashboard
+```
+
+---
+
+# Installation
+
+## Prérequis
 
 - Java 17+
 - Maven 3.9+
+- Node.js 22+
+- Angular CLI
 - MySQL 8+
-- Keycloak
+- Keycloak 26+
 
-### Clonage
+---
 
-```bash
-git clone https://github.com/FAHDELL/flux_watcher.git
-
-cd flux_watcher/back-end/indicateur
-```
-
-### Compilation
+## Backend
 
 ```bash
+cd back-end/indicateur
+
 mvn clean install
-```
 
-### Lancement
-
-```bash
 mvn spring-boot:run
 ```
 
-ou
-
-```bash
-java -jar target/indicateur.jar
-```
-
 ---
 
-## ⚙️ Configuration
-
-L'application utilise des variables d'environnement afin d'éviter le stockage de secrets dans le code.
-
-### Base de données
+## Frontend
 
 ```bash
-export DB_URL=jdbc:mysql://localhost:3306/indicateur_db
-export DB_USERNAME=root
-export DB_PASSWORD=secret
+cd front-end
+
+npm install
+
+ng serve
 ```
 
-### Keycloak
-
-```bash
-export KEYCLOAK_ISSUER_URI=http://localhost:8080/realms/exia-realms
-
-export KEYCLOAK_JWK_URI=http://localhost:8080/realms/exia-realms/protocol/openid-connect/certs
-```
-
-### Scanner de fichiers
-
-```bash
-export FILE_SCANNER_BASE_PATH=/data/flux
-
-export FILE_SCANNER_PATH_SUFFIX=/incoming
-```
-
-### CORS
-
-```bash
-export ALLOWED_ORIGINS=http://localhost:4200
-```
-
----
-
-## 🔐 Sécurité
-
-L'application est configurée comme Resource Server OAuth2.
-
-Les jetons JWT sont validés via Keycloak.
-
-Fonctionnalités :
-
-- Validation JWT
-- Vérification du Realm
-- Gestion des audiences
-- Contrôle des accès API
-
----
-
-## 📊 Monitoring
-
-### Health Check
-
-```http
-GET /actuator/health
-```
-
-### Informations
-
-```http
-GET /actuator/info
-```
-
-### Métriques
-
-```http
-GET /actuator/metrics
-```
-
-### Prometheus
-
-```http
-GET /actuator/prometheus
-```
-
----
-
-## 📝 Journalisation
-
-Les logs sont enregistrés dans :
+Application disponible :
 
 ```text
-logs/indicateur.log
+http://localhost:4200
 ```
 
-Caractéristiques :
+---
 
-- Rotation automatique
-- Taille maximale configurable
-- Conservation historique
-- Niveau configurable par variable d'environnement
+# Configuration
+
+## Variables Backend
+
+```properties
+DB_URL=
+DB_USERNAME=
+DB_PASSWORD=
+
+KEYCLOAK_ISSUER_URI=
+KEYCLOAK_JWK_URI=
+
+FILE_SCANNER_BASE_PATH=
+FILE_SCANNER_PATH_SUFFIX=
+```
 
 ---
 
-## 🌍 Variables d'environnement principales
+# Monitoring
 
-| Variable | Description |
-|-----------|-------------|
-| DB_URL | URL MySQL |
-| DB_USERNAME | Utilisateur MySQL |
-| DB_PASSWORD | Mot de passe MySQL |
-| KEYCLOAK_ISSUER_URI | Realm Keycloak |
-| KEYCLOAK_JWK_URI | Endpoint JWK |
-| FILE_SCANNER_BASE_PATH | Répertoire surveillé |
-| FILE_SCANNER_PATH_SUFFIX | Sous-répertoire |
-| ALLOWED_ORIGINS | CORS |
-| SERVER_PORT | Port d'écoute |
-| LOG_LEVEL_APP | Niveau de logs |
-
----
-
-## 🔄 Cycle de fonctionnement
+Endpoints disponibles :
 
 ```text
-Répertoire surveillé
-          │
-          ▼
-   File Scanner
-          │
-          ▼
- Analyse des flux
-          │
-          ▼
- Base MySQL
-          │
-          ▼
- API REST
-          │
-          ▼
- Dashboard / Consommateur
+/actuator/health
+
+/actuator/info
+
+/actuator/metrics
+
+/actuator/prometheus
 ```
 
 ---
 
-## 🚀 Déploiement
+# Structure du Projet
 
-### Production
-
-Recommandations :
-
-- Utiliser HTTPS
-- Déployer derrière un reverse proxy
-- Utiliser des secrets Kubernetes ou Vault
-- Restreindre les endpoints Actuator
-- Configurer Prometheus et Grafana
+```text
+flux_watcher
+│
+├── front-end
+│   ├── src
+│   ├── app
+│   ├── services
+│   ├── guards
+│   ├── pages
+│   └── components
+│
+├── back-end
+│   └── indicateur
+│       ├── controller
+│       ├── service
+│       ├── repository
+│       ├── entity
+│       ├── security
+│       └── scheduler
+│
+└── documentation
+```
 
 ---
 
-## 🤝 Contribution
+# Fonctionnalités Principales
 
-1. Fork du projet
-2. Création d'une branche
-
-```bash
-git checkout -b feature/ma-feature
-```
-
-3. Commit
-
-```bash
-git commit -m "Ajout d'une nouvelle fonctionnalité"
-```
-
-4. Push
-
-```bash
-git push origin feature/ma-feature
-```
-
-5. Pull Request
+- Authentification SSO
+- Gestion des rôles
+- Dashboard temps réel
+- Surveillance SMB
+- Historisation des flux
+- Analyse des métadonnées
+- API REST sécurisées
+- Monitoring applicatif
 
 ---
 
-## 📄 Licence
+# Roadmap
 
-Projet développé par Exia Technologies.
-
-Tous droits réservés.
+- Notifications Email
+- Notifications Teams
+- Export Excel
+- Export PDF
+- Alertes temps réel
+- Gestion multi-sites
+- Monitoring Prometheus/Grafana
+- Conteneurisation Docker
 
 ---
 
-## 👨‍💻 Auteur
+# Auteur
 
-**FAHDELL**
+**Fahd Ellahia**
 
-GitHub : https://github.com/FAHDELL
+GitHub :
+https://github.com/FAHDELL
